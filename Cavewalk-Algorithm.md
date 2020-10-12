@@ -21,7 +21,7 @@ There is one edge-case to consider, and that's when it could theoretically perfo
 The three choices above are, without a doubt, best illustrated by a picture. See figure 1.
 
 **Figure 1**. The three possible choices
-![image](https://user-images.githubusercontent.com/1904331/95707418-7cae7d00-0c27-11eb-9419-a6bbdfc2ca01.png)
+![image](https://user-images.githubusercontent.com/1904331/95707582-e595f500-0c27-11eb-9374-57619f20f42d.png)
 
 In each of the three choices depicted, the icons are as follows:
 
