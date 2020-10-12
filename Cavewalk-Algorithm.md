@@ -1,5 +1,5 @@
-The Minecraft Cavewalk Algorithm
-by trunksbomb
+# The Minecraft Cavewalk Algorithm
+**by trunksbomb**
 
 The goal is simple -- map a single, continguous line that follows the contours of the terrain (usually a cave) from one predetermined point until it reaches a second predetermined point. The outline must be able to account for all potential variations in terrain including overhangs, walls and deadends.  
 The algorithm detailed herein is most similar to the Wall Follower rule for solving mazes, except that we are not trying to exit to a predetermined point as you would in a maze. If you are not familiar with this rule of maze solving, the principle is this: Put one hand on a wall as you enter the maze and keep that same hand on the wall as you maneuver. In many cases, doing so will get you to the exit (or, upon reversing, reliably return you to where you started).  
@@ -20,7 +20,8 @@ Once the algorithm has been fed its relevant information, it will begin. The fun
 There is one edge-case to consider, and that's when it could theoretically perform its first, preferred step to wrap around on the same block, but where there is a solid block impeding its path (that is, if it were a physical being unable to phase through matter). This would effectively put it into a new "cave", so to speak, causing unexpected results for the player. To compensate, when this edge case is encountered the algorithm will perform the only remaining logical step of its three possible steps -- the third, where it will step onto the block impeding it from continuing with step one.  
 The three choices above are, without a doubt, best illustrated by a picture. See figure 1.
 
-
+**Figure 1**. The three possible choices
+![image](https://user-images.githubusercontent.com/1904331/95707418-7cae7d00-0c27-11eb-9419-a6bbdfc2ca01.png)
 
 In each of the three choices depicted, the icons are as follows:
 
